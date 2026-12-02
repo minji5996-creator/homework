@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cinema,Arial,48,&H00F6F6F6,&H00F6F6F6,&H00101010,&H70000000,0,-1,0,0,100,100,0,0,1,1.6,0.7,2,100,100,70,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.50,0:00:05.11,Cinema,,0,0,0,,{\fad(65,90)}One chip. In and out.
+Dialogue: 0,0:00:13.20,0:00:14.34,Cinema,,0,0,0,,{\fad(65,90)}Nobody move!
+Dialogue: 0,0:00:14.95,0:00:15.82,Cinema,,0,0,0,,{\fad(65,90)}A little help?
+Dialogue: 0,0:00:16.65,0:00:18.02,Cinema,,0,0,0,,{\fad(65,90)}Let's try this.
+Dialogue: 0,0:00:22.00,0:00:23.40,Cinema,,0,0,0,,{\fad(65,90)}That works too.
+Dialogue: 0,0:00:23.85,0:00:26.40,Cinema,,0,0,0,,{\fad(65,90)}NOVA. Your AI companion.
+Dialogue: 0,0:00:26.60,0:00:28.85,Cinema,,0,0,0,,{\fad(65,90)}Whatever's on your mind, let's talk.

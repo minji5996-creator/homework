@@ -1,0 +1,23 @@
+1
+00:00:03,400 --> 00:00:06,130
+<i>One cube. Perfectly safe.</i>
+
+2
+00:00:07,500 --> 00:00:09,260
+<i>Blue... it's growing.</i>
+
+3
+00:00:09,950 --> 00:00:11,610
+<i>That's... rather strong.</i>
+
+4
+00:00:15,700 --> 00:00:16,660
+<i>Turn it off!</i>
+
+5
+00:00:22,000 --> 00:00:23,430
+<i>Needs more milk.</i>
+
+6
+00:00:24,680 --> 00:00:28,910
+<i>NOVA. Small companions. Big adventures!</i>

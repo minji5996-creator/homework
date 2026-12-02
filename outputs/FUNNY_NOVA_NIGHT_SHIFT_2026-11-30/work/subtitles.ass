@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cinema,Arial,32,&H00F6F6F6,&H00F6F6F6,&H00101010,&H70000000,0,-1,0,0,100,100,0,0,1,1.1,0.5,2,67,67,47,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.10,0:00:07.08,Cinema,,0,0,0,,{\fad(65,90)}Relax, Mint. It’s only an exhibit.
+Dialogue: 0,0:00:07.20,0:00:08.53,Cinema,,0,0,0,,{\fad(65,90)}And what about THAT?!
+Dialogue: 0,0:00:12.30,0:00:14.44,Cinema,,0,0,0,,{\fad(65,90)}Look at the brushes, Mint.
+Dialogue: 0,0:00:15.30,0:00:17.69,Cinema,,0,0,0,,{\fad(65,90)}It’s cleaning. We’re blocking its way.
+Dialogue: 0,0:00:18.00,0:00:20.12,Cinema,,0,0,0,,{\fad(65,90)}There you go. All clear!
+Dialogue: 0,0:00:21.00,0:00:23.04,Cinema,,0,0,0,,{\fad(65,90)}Blue… what are you doing?
+Dialogue: 0,0:00:23.75,0:00:26.70,Cinema,,0,0,0,,{\fad(65,90)}At my age, I appreciate a lift.

@@ -1,0 +1,19 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cinema,Arial,48,&H00F6F6F6,&H00F6F6F6,&H00101010,&H70000000,0,-1,0,0,100,100,0,0,1,1.6,0.7,2,100,100,70,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.40,0:00:06.13,Cinema,,0,0,0,,{\fad(65,90)}One cube. Perfectly safe.
+Dialogue: 0,0:00:07.50,0:00:09.26,Cinema,,0,0,0,,{\fad(65,90)}Blue... it's growing.
+Dialogue: 0,0:00:09.95,0:00:11.61,Cinema,,0,0,0,,{\fad(65,90)}That's... rather strong.
+Dialogue: 0,0:00:15.70,0:00:16.66,Cinema,,0,0,0,,{\fad(65,90)}Turn it off!
+Dialogue: 0,0:00:22.00,0:00:23.43,Cinema,,0,0,0,,{\fad(65,90)}Needs more milk.
+Dialogue: 0,0:00:24.68,0:00:28.91,Cinema,,0,0,0,,{\fad(65,90)}NOVA. Small companions. Big adventures!

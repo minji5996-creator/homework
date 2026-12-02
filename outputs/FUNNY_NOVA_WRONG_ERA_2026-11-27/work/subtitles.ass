@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cinema,Arial,32,&H00F6F6F6,&H00F6F6F6,&H00101010,&H70000000,0,-1,0,0,100,100,0,0,1,1.1,0.5,2,67,67,47,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.35,0:00:05.28,Cinema,,0,0,0,,{\fad(65,90)}Earth. Right on time.
+Dialogue: 0,0:00:06.20,0:00:08.53,Cinema,,0,0,0,,{\fad(65,90)}Blue… what year did you pick?
+Dialogue: 0,0:00:09.25,0:00:10.96,Cinema,,0,0,0,,{\fad(65,90)}Oh. Oops.
+Dialogue: 0,0:00:17.00,0:00:19.43,Cinema,,0,0,0,,{\fad(65,90)}Mint. Breathe. Follow my voice.
+Dialogue: 0,0:00:20.00,0:00:21.80,Cinema,,0,0,0,,{\fad(65,90)}This way! Door’s open!
+Dialogue: 0,0:00:22.20,0:00:24.59,Cinema,,0,0,0,,{\fad(65,90)}See? Nothing to worry about.
+Dialogue: 0,0:00:25.20,0:00:27.19,Cinema,,0,0,0,,{\fad(65,90)}THEN WHY IS IT STILL HERE?!

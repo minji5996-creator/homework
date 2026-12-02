@@ -1,0 +1,1937 @@
+{
+  "date": "2026-12-02",
+  "files": [
+    {
+      "path": "[최종 콘텐츠]FINAL/2026-11-30/FUNNY_NOVA_NIGHT_SHIFT_FINAL_50s_4K.mp4",
+      "bytes": 118301662,
+      "sha256": "e4a4ee679be0942cb83f5be0a12abdda1a241cd007656efb3628269e74f1763b",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_CAKE_2026-11-26/FUNNY_NOVA_CAKE_SEEDANCE_RAW_10s.mp4",
+      "bytes": 11344914,
+      "sha256": "f15aceb3123908d71c72c016f6940353f9d5994ea1137d79e777ec619cc13bc2",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_CAKE_2026-11-26/FUNNY_NOVA_CAKE_V1_10s_1080p.mp4",
+      "bytes": 5840481,
+      "sha256": "aa403aa84d95ccfe1edf72a0c468b1ab315859753c2f8098753aeeaa3abbd6f8",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_CAKE_2026-11-26/work/characters.jpg",
+      "bytes": 47750,
+      "sha256": "c636325ee96c2c034b3500b8963222b86efd0ce02d0fe5a0a807aa64fa3adb0c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_CAKE_2026-11-26/work/final_review.jpg",
+      "bytes": 87188,
+      "sha256": "40b3ae5577969df0b83405754836a1ae55fe5b08bc6604927bdf99bf09f90a8e",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_CAKE_2026-11-26/work/raw_review.jpg",
+      "bytes": 156162,
+      "sha256": "bf38620e919cb2886b6ff16166b9350e1bbf5136a572f30beb2427a2ca3bb462",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_CAKE_2026-11-26/work/reference.jpg",
+      "bytes": 51659,
+      "sha256": "e03ae67b171b43f2f4ea2d518f9635733d55528493d5a8980d955ed96290e059",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/assets/COSMIC_DOT_white.png",
+      "bytes": 34401,
+      "sha256": "2b27127b30910b8af3c787d702bcf77db8a5e2871b428cb642a6d835f331b10b",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/assets/FUNNY_NOVA.png",
+      "bytes": 1128791,
+      "sha256": "5cafb54fabe004d94433f30f043e3349a54690ed772a4e969940043fe051e963",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/assets/MUSEUM_CONTINUITY_REFERENCE.png",
+      "bytes": 1399403,
+      "sha256": "8c9e2037159822364fd1dc9ae9599abb06784ba3de6c75acbd6accc1d30ce84a",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/assets/NIGHT_SHIFT_ACTION_BGM.mp3",
+      "bytes": 480697,
+      "sha256": "be4def344a660f1d85ceda9483ccf31782c073c27e97d813aea9725c1d2a85ab",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/assets/NOVA-BLUE.png",
+      "bytes": 915604,
+      "sha256": "5b4fcc53f3782cc4904c039f27fa872814f0b2c73fedd21e776a09208498a004",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/assets/NOVA-MINT.png",
+      "bytes": 924238,
+      "sha256": "b9e6a1eb2e86a92a5492b4a8a8ab7ae962dba407084b9ff97c30dc4d03534c36",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/assets/NOVA-PINK.png",
+      "bytes": 1028986,
+      "sha256": "ca58a211e4f20e63c54a32a4124bd0aeacb7c126dc22c1d690c16f90a6bd506e",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/assets/NOVA-YELLOW.png",
+      "bytes": 1043037,
+      "sha256": "9e3f9a778a816a38ceaefd34a7971b32e357f983697e34a5f717381730a02a69",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/FUNNY_NOVA_NIGHT_SHIFT_EN.srt",
+      "bytes": 520,
+      "sha256": "42d050c7a5e1b5a599097fba35d864da238f0ff0cedc577fb32c9876d0160b2f",
+      "type": "support"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/FUNNY_NOVA_NIGHT_SHIFT_V1_30s_480p.mp4",
+      "bytes": 6460653,
+      "sha256": "d8b5d61d7ef0d4d28921b8509e0d83b983cbcefa16ece75fc7f0621e3fea2934",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/night_shift_raw.mp4",
+      "bytes": 11434891,
+      "sha256": "fd46581af12ed47c8433d04cc3d93fdb7fce124ad4075d39ec39b1b5257e81d5",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/assets/COSMIC_DOT_white.png",
+      "bytes": 34401,
+      "sha256": "2b27127b30910b8af3c787d702bcf77db8a5e2871b428cb642a6d835f331b10b",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/assets/FUNNY_NOVA.png",
+      "bytes": 1128791,
+      "sha256": "5cafb54fabe004d94433f30f043e3349a54690ed772a4e969940043fe051e963",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/assets/MUSEUM_CONTINUITY_REFERENCE.png",
+      "bytes": 1399403,
+      "sha256": "8c9e2037159822364fd1dc9ae9599abb06784ba3de6c75acbd6accc1d30ce84a",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/assets/NIGHT_ROOM_VACUUM_REFERENCE.png",
+      "bytes": 446713,
+      "sha256": "a88b11fe10a89125db23e4e4b967f5b8885511b9bf25e752e43385c98c351fd4",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/assets/NIGHT_SHIFT_50S_BGM.mp3",
+      "bytes": 800853,
+      "sha256": "55d91b167eecd1fb1387268ef8e4c81c1eb5b347f7c86e0e20ac1f15fc4e3cce",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/assets/NOVA-BLUE.png",
+      "bytes": 915604,
+      "sha256": "5b4fcc53f3782cc4904c039f27fa872814f0b2c73fedd21e776a09208498a004",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/assets/NOVA-MINT.png",
+      "bytes": 924238,
+      "sha256": "b9e6a1eb2e86a92a5492b4a8a8ab7ae962dba407084b9ff97c30dc4d03534c36",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/assets/NOVA-PINK.png",
+      "bytes": 1028986,
+      "sha256": "ca58a211e4f20e63c54a32a4124bd0aeacb7c126dc22c1d690c16f90a6bd506e",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/assets/NOVA-YELLOW.png",
+      "bytes": 1043037,
+      "sha256": "9e3f9a778a816a38ceaefd34a7971b32e357f983697e34a5f717381730a02a69",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/assets/PART1_END_REFERENCE.png",
+      "bytes": 388502,
+      "sha256": "b9cb86d81fbc590b567b01adf27a8738eca137bc8d3b2aff02140815f3b54a17",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/FUNNY_NOVA_NIGHT_SHIFT_V2_EN.srt",
+      "bytes": 520,
+      "sha256": "4b3afd1d3c268c2e1d6e99343af78b91b418ac792459d79a5f0cc48818a02075",
+      "type": "support"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/FUNNY_NOVA_NIGHT_SHIFT_V2_FULL_50s_480p.mp4",
+      "bytes": 9593148,
+      "sha256": "a6c8f2ccf0a5ce4042b225ad3cc648f81a71f427e84e58c918df4bef08034eaa",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/FUNNY_NOVA_NIGHT_SHIFT_V2_PART1_30s_480p.mp4",
+      "bytes": 5642190,
+      "sha256": "7e35cfccace52199d05e365813f0d5e7ab2e286d26c25d02b6b75937f4845e26",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/FUNNY_NOVA_NIGHT_SHIFT_V2_PART2_20s_480p.mp4",
+      "bytes": 3668687,
+      "sha256": "7f4f9f6e0955b6ab944aa3edfcdeacf4ad75ebe67e11e6a60de34b2c4e192749",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/blue_brushes.wav",
+      "bytes": 95260,
+      "sha256": "4c305f1cb317d684c8a167476746fecb481c32fa58fb67afbfc423a40873c8ba",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/blue_lift.wav",
+      "bytes": 133842,
+      "sha256": "443a18e8824ea3d72cd31c06a798d96683d5b62ed231bdd5dbad5a7aeb233926",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/blue_relax.wav",
+      "bytes": 135404,
+      "sha256": "ba41cf81e08c4bb375e8ec407785c6ac721d574c393c9ad755a4aa7286960ef1",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/dialogue_full_50s.wav",
+      "bytes": 2400044,
+      "sha256": "13bd4cab6977d40610e9a9e6959615cc6d2885cc3d008cd36cbb0e8b2000bfb6",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/dialogue_part1_30s.wav",
+      "bytes": 1440044,
+      "sha256": "0ddbdbbaa6d5745a076f5358c684c77bb0cbcb9bb00f0f0c1d73bed6a6e758af",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/dialogue_part2_20s.wav",
+      "bytes": 960044,
+      "sha256": "c161c9e407a71e7edf700a6c6ddd249a319686e377bd265fe2b6058038b4268b",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/duplicate_review_0.jpg",
+      "bytes": 293498,
+      "sha256": "d98602a5f384b26f01615ab857c67fc1d53715e3ba7d262d8b9163781b6a6699",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/duplicate_review_1.jpg",
+      "bytes": 305973,
+      "sha256": "4c383dcbc9206951be1c21bfab322b1996e02ab191c64d8cea73495f0294766c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/final_review.jpg",
+      "bytes": 217310,
+      "sha256": "e902543f8f3711ec1d7ad38d9acfe88927770da671eb0780b3c8bc38878556e9",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/mint_motion_review.jpg",
+      "bytes": 99625,
+      "sha256": "07cf79048f90cd9f745475a97d6340b321841d8a8e3b116125be54943dffdade",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/mint_what.wav",
+      "bytes": 56204,
+      "sha256": "bb7a7808205ddcadffa706b110a41fad68e07d3baf575b6703e2c049b12aefa7",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/part1_review.jpg",
+      "bytes": 167539,
+      "sha256": "43d711667ba35cdd8ed8ec6a01d53ffd1262ba956ae9202e5971196eeaf73a33",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/part2_review.jpg",
+      "bytes": 212328,
+      "sha256": "35926e1e40d53b4a5ac3e7578479d9799011a212e5dde5d87337c82bb5be1e6a",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/pink_blue.wav",
+      "bytes": 90416,
+      "sha256": "5dc55f208479f2876c8cfbc17f8d8259821e4279b47a4dc40fb10e5c71c8f7f2",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/pink_cleaning.wav",
+      "bytes": 107084,
+      "sha256": "c7cf6d573d6820970a8aa51b7ecf3ad444afee2a0ac06b4728d8ed8fe3a69019",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/subtitles.ass",
+      "bytes": 1223,
+      "sha256": "81f4b647983f1f68a6830dda879ca075c1aee5e9a04c85d3cda68419d27314fe",
+      "type": "support"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/vacuum_double_detail.jpg",
+      "bytes": 207952,
+      "sha256": "cb1709f9f6949b2713a45f5510b718a784d8fa7d2a1262cf9ee5081fc9a0ddd2",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/vacuum_double_detail2.jpg",
+      "bytes": 206739,
+      "sha256": "3f148d953dc622784bc3635183cd683931cde09b012f6a8cbaf4d9e8d07948e3",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v2_50s/work/yellow_clear.wav",
+      "bytes": 94124,
+      "sha256": "c2e57516e7819db236c26e46953b457761a09b02e06cbd329d8325ce30f45c8c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v3_single_vacuum/FUNNY_NOVA_NIGHT_SHIFT_V3_FULL_50s_480p.mp4",
+      "bytes": 12020636,
+      "sha256": "ad8af616a87b2bbd50fa9d5d5e3231fea4a58d560323aa144abd911fadb3d441",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v3_single_vacuum/FUNNY_NOVA_NIGHT_SHIFT_V3_PART2_20s_480p.mp4",
+      "bytes": 4712695,
+      "sha256": "c0a2bc81df37f4f56abf12f1816ea1392580ea6c8586c2956897c984dd48815b",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v3_single_vacuum/work/final_review.jpg",
+      "bytes": 109914,
+      "sha256": "1e6abf49df5509f7b5b671ddfebd613b60912576fc391d085a588e3d95768035",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v3_single_vacuum/work/repair_preview.jpg",
+      "bytes": 414933,
+      "sha256": "9833a6377ab52c43d4345bf98e1593b991c1758201b8ed0e065a2575af2fa78c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v4_upscale_4k/NIGHT_SHIFT_BYTEDANCE_4K_NATIVE.mp4",
+      "bytes": 118304320,
+      "sha256": "5c3781d5db25ea2845c49cb03da1f9be442d680f9dba058a33e23c5584cd899d",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v4_upscale_4k/work/single_vacuum_4k.png",
+      "bytes": 3233052,
+      "sha256": "5b40c494da829313c1a15d47ac62e772c36265af43f3d03fd7a64d0bc8d61e94",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/v4_upscale_4k/work/source_comparison.jpg",
+      "bytes": 385247,
+      "sha256": "6920f1b4a937ff97fe6f93649bb5b531a02f40243203856cda7a1e38cd7e9dff",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/blue_brushes.wav",
+      "bytes": 95260,
+      "sha256": "4c305f1cb317d684c8a167476746fecb481c32fa58fb67afbfc423a40873c8ba",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/blue_brushes_original.wav",
+      "bytes": 69164,
+      "sha256": "e3ba16eebaf6dcd4d936f302f6c8ec530791ead04e01e5cbbb2ed378a2137790",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/blue_lift.wav",
+      "bytes": 133842,
+      "sha256": "443a18e8824ea3d72cd31c06a798d96683d5b62ed231bdd5dbad5a7aeb233926",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/blue_lift_original.wav",
+      "bytes": 112364,
+      "sha256": "9ba3b581057d08ed4a0e426907b354b7b103ead857c91e8b2f93a7d3b202bbd1",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/blue_relax.wav",
+      "bytes": 135404,
+      "sha256": "ba41cf81e08c4bb375e8ec407785c6ac721d574c393c9ad755a4aa7286960ef1",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/blue_verify.wav",
+      "bytes": 89254,
+      "sha256": "206b1b50b379189ac57badb24eee5797a64b97a9962853949d2e31f0a4e5c084",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/detail_review.jpg",
+      "bytes": 184487,
+      "sha256": "0dbdede063096ffb648bd579066839a4341dcfba896057a8d87e41e5d8678329",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/dialogue_timing_reference.wav",
+      "bytes": 1440044,
+      "sha256": "479215786fb85f40dfef96200ac7b397918cc5205de63fbd1cd0e5aa93b820c2",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/final_review.jpg",
+      "bytes": 152426,
+      "sha256": "0e0edd41c8f0b9dd674552bf7ac75d6e7078f27cf1b8304004bfdf7450576cad",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/mint_verify.wav",
+      "bytes": 37518,
+      "sha256": "a32751ac6af5429bd6bb676878ebacfb471550035056c311f52dd46cf9bd3e50",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/mint_what.wav",
+      "bytes": 56204,
+      "sha256": "bb7a7808205ddcadffa706b110a41fad68e07d3baf575b6703e2c049b12aefa7",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/pink_blue.wav",
+      "bytes": 90416,
+      "sha256": "5dc55f208479f2876c8cfbc17f8d8259821e4279b47a4dc40fb10e5c71c8f7f2",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/pink_blue_original.wav",
+      "bytes": 67724,
+      "sha256": "9063ced10c9eced72ebbe550004102e5dfb521bc85e443ab946cefe400d6abdd",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/pink_cleaning.wav",
+      "bytes": 107084,
+      "sha256": "c7cf6d573d6820970a8aa51b7ecf3ad444afee2a0ac06b4728d8ed8fe3a69019",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/pink_verify.wav",
+      "bytes": 60304,
+      "sha256": "eb09701a16bf6bc13882488e4456811eed9f3ecd4d82515fccbf9f7d0423fbdd",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/raw_review.jpg",
+      "bytes": 155413,
+      "sha256": "1c359354900b3cf1deb32cad11756757f9e7d4a7b910b78d42ac10e50b793a51",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/ref_blue.wav",
+      "bytes": 103758,
+      "sha256": "a502d24e1ff739c194886978dceb861eb8b326a46261e6788c60a4bac90beabf",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/ref_mint.wav",
+      "bytes": 96078,
+      "sha256": "b2773fa1d072c0f9eb3b481470d228c44c98261cd12a349ffdf96440eb73acb9",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/ref_pink.wav",
+      "bytes": 92238,
+      "sha256": "9df1dada03b1a3d6304442538d293d7e9942dbe8afd20038c6b6a44645161632",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/ref_yellow.wav",
+      "bytes": 103758,
+      "sha256": "1e435d985d57dfe2e9f72883573e362fc107a5dcdb63340f81eda21fa48da83c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/subtitles.ass",
+      "bytes": 1223,
+      "sha256": "5f1298bde0d447f8a9ce9182e750fcfaf4a2274be10251ee0373bc29ddfad703",
+      "type": "support"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/yellow_clear.wav",
+      "bytes": 94124,
+      "sha256": "c2e57516e7819db236c26e46953b457761a09b02e06cbd329d8325ce30f45c8c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_NIGHT_SHIFT_2026-11-30/work/yellow_verify.wav",
+      "bytes": 62798,
+      "sha256": "7837561af66f662a9f637cddaaec5d474273e74fba6a311d540b1adcf8e369cb",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/assets/COSMIC_DOT_white.png",
+      "bytes": 34401,
+      "sha256": "2b27127b30910b8af3c787d702bcf77db8a5e2871b428cb642a6d835f331b10b",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/assets/FUNNY_NOVA.png",
+      "bytes": 1128791,
+      "sha256": "5cafb54fabe004d94433f30f043e3349a54690ed772a4e969940043fe051e963",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/assets/NOVA-BLUE.png",
+      "bytes": 915604,
+      "sha256": "5b4fcc53f3782cc4904c039f27fa872814f0b2c73fedd21e776a09208498a004",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/assets/NOVA-MINT.png",
+      "bytes": 924238,
+      "sha256": "b9e6a1eb2e86a92a5492b4a8a8ab7ae962dba407084b9ff97c30dc4d03534c36",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/assets/NOVA-PINK.png",
+      "bytes": 1028986,
+      "sha256": "ca58a211e4f20e63c54a32a4124bd0aeacb7c126dc22c1d690c16f90a6bd506e",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/assets/NOVA-YELLOW.png",
+      "bytes": 1043037,
+      "sha256": "9e3f9a778a816a38ceaefd34a7971b32e357f983697e34a5f717381730a02a69",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/assets/SNACK_HEIST_ROOM_REFERENCE.png",
+      "bytes": 1689170,
+      "sha256": "f73382a530d14571e979ce35503544a9b72eb06d35dd89766c29141084b67bba",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/assets/SNACK_HEIST_SPY_ACTION_BGM.mp3",
+      "bytes": 480697,
+      "sha256": "d956192e45b59d17f8b7b96edc2ceb766096dd6a3686e0b4566efd5c88946465",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/FUNNY_NOVA_SNACK_HEIST_EN.srt",
+      "bytes": 258,
+      "sha256": "3cdee2a2e973550b3f528194c93c8f4f098d776b0b87e3d387860def5dba78a9",
+      "type": "support"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/FUNNY_NOVA_SNACK_HEIST_V1_30s_1080p.mp4",
+      "bytes": 22332384,
+      "sha256": "a26a893560dca9f4e535a2f0c3964ff160f6d1070c528706efe14ca896c4cb24",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/FUNNY_NOVA_SNACK_HEIST_V2_ORIGINAL_FACES_30s_1080p.mp4",
+      "bytes": 20930995,
+      "sha256": "eabcc0ccb4859c166ae921e834638e5d26352ed5f5af6c7f968ee35b95ccfe64",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/FUNNY_NOVA_SNACK_HEIST_V3_DYNAMIC_30s_1080p.mp4",
+      "bytes": 21484852,
+      "sha256": "d63624b75b0e73e5eec708561e3ae94d0ef25190a0a7bc6f8b180dd335ddfdb1",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/FUNNY_NOVA_SNACK_HEIST_V4_AI_COMPANION_30s_1080p.mp4",
+      "bytes": 21520674,
+      "sha256": "8ab57a6aeebf0ffc7e2ff4c2bb67540e4807405a3aafd3568929a703a5dd0e5f",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/FUNNY_NOVA_SNACK_HEIST_V4_COMPANION_EN.srt",
+      "bytes": 450,
+      "sha256": "2ae834d8e16362b59b2d678bd5b4e4b189f45148801c9adc9723aa8e7f1a3e28",
+      "type": "support"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/snack_heist_led_synced.mp4",
+      "bytes": 24026357,
+      "sha256": "bfa4488c3f633b37b67025825c53733150982d5fda8a8ea3b41b34de480df146",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/snack_heist_raw.mp4",
+      "bytes": 27541045,
+      "sha256": "45c78c1b94f4e2f50143cb510ce206ec3141495fc9b8ceea47b7e230c6cb441c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/snack_heist_v3_action_insert.mp4",
+      "bytes": 10547032,
+      "sha256": "266b0712444e1a64e11b9f4874af6c86b865ac1ccc5b0119837fc8c863546ad2",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/blue_freeze.wav",
+      "bytes": 47084,
+      "sha256": "b06609999e7a75963af202475c453c278f42f4006b614ca4243316b96312e353",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/blue_plan.wav",
+      "bytes": 69644,
+      "sha256": "4f734c65d7dcd6b2d9332ce0f6dcb0f33a32f5a38a1824b2ca6138a9fa84c62d",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/blue_punch.wav",
+      "bytes": 59564,
+      "sha256": "e8b1ab2101d1b063bf79212168dba66f618aff58df065da3c85649bbe97dbf3a",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/blue_verify.wav",
+      "bytes": 39758,
+      "sha256": "bfb7666f332340dcc0714620dd3156a7e63eec2723c8d174c9f9bc07c6ba8525",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/closeup_review.jpg",
+      "bytes": 143034,
+      "sha256": "a1697d46516059873fe628b431fe4132d29b29efd2bcb2416a6b0c978d7d9a76",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/dialogue_timing_reference.wav",
+      "bytes": 1440078,
+      "sha256": "f2d6df265d3edb9b09cf589b58bb621b79cc027ada0964664bea9d9bf40a4f3d",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/final_review.jpg",
+      "bytes": 177749,
+      "sha256": "cd055e44e3c07eee0661f188700232304630ad3e45bb58094777e4bce4de0b22",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/hanging.jpg",
+      "bytes": 34158,
+      "sha256": "e94b32c1f32abb2929de69f1f4763ddab370021dfabbea997ab1aa9bef724927",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/led_review.jpg",
+      "bytes": 107002,
+      "sha256": "2b1dd9f993f29acf538c325e23adb7861977324dd1a69c974aeab1337c41d087",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/narrator.wav",
+      "bytes": 180524,
+      "sha256": "27586bf189f35a543e6dd4afed5810f9f7874fee7bd78dcd730c3440483efcee",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/punch_review.jpg",
+      "bytes": 93406,
+      "sha256": "8fd359802a1b5844b7ea593e8a6feba181f8fa29be4f7f685e07fa4ff48a5e18",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/raw_review.jpg",
+      "bytes": 182219,
+      "sha256": "de6245909b807c16934ca07c79b7c0546b14e20d0ae91a82e42c74debf3f8930",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/ref_blue.wav",
+      "bytes": 103758,
+      "sha256": "a502d24e1ff739c194886978dceb861eb8b326a46261e6788c60a4bac90beabf",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/subtitles.ass",
+      "bytes": 907,
+      "sha256": "3d09c0a8635b7a535c0dbfdf61a58410e6b7ff619c5b5bcbfb9ec6fa18f6f99c",
+      "type": "support"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/v2_original_faces_review.jpg",
+      "bytes": 90771,
+      "sha256": "35e9d7e534f0086cbdda7c2c2d74e72e9193317040cb545f0e1dee471be5d911",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/v3_final_review.jpg",
+      "bytes": 162407,
+      "sha256": "739174b89eb243b507e61158b1425080cc71f4caf75f1de8b1e2f12ca73b3d3a",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/v3_insert_review.jpg",
+      "bytes": 116247,
+      "sha256": "a372270cd26261a0c57ec456f754593fda46a92e739ed732fb6a94e5fc363bd3",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/v4/dialogue_timing_reference.wav",
+      "bytes": 1440078,
+      "sha256": "cc3905b22c060116936840a5edbbb48488d6f1f40799619e0392bbad07882f4f",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/v4/final_review.jpg",
+      "bytes": 175382,
+      "sha256": "b59435a91645c0d89a55c407ca65577690186e80610c8b2488cbaaa99ab27c51",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/v4/mint_help.wav",
+      "bytes": 34124,
+      "sha256": "18a2c035ad57d266a1d7297b12caf34d83cd356b6a32aec8c69f1320781a5c57",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/v4/mint_verify.wav",
+      "bytes": 22798,
+      "sha256": "bf2b58c6ef9bac5cb2b7b1ff5f4224b17cfd65ebc6f294552f4c92865f6d34d8",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/v4/narrator.wav",
+      "bytes": 238240,
+      "sha256": "16b4e92fc3a61eb9e0b2926614bbaefcb6694f90cc79c99f56ae06c72561f672",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/v4/narrator_original.wav",
+      "bytes": 255404,
+      "sha256": "2f37d208db4787c68c20cdcb5486ad248a1971bb61de8bdd65d4c413dac16f76",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/v4/ref_mint.wav",
+      "bytes": 96078,
+      "sha256": "b2773fa1d072c0f9eb3b481470d228c44c98261cd12a349ffdf96440eb73acb9",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/v4/ref_yellow.wav",
+      "bytes": 103758,
+      "sha256": "1e435d985d57dfe2e9f72883573e362fc107a5dcdb63340f81eda21fa48da83c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/v4/subtitles.ass",
+      "bytes": 1156,
+      "sha256": "23749b54f1ae6693e1d03dedd878688f944490fb8862f62c0114bb6b1baef4d1",
+      "type": "support"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/v4/yellow_try.wav",
+      "bytes": 58124,
+      "sha256": "d81444fdefe3cef16e8df52b67ada41736db6ce6e4c18711ed0930f690b87a15",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_SNACK_HEIST_2026-11-08/work/v4/yellow_verify.wav",
+      "bytes": 38798,
+      "sha256": "11d2b18310ec555801f564483ff6b496f4545338fe6c4a2f2d5d8e785cccbb00",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/assets/COSMIC_DOT_white.png",
+      "bytes": 34401,
+      "sha256": "2b27127b30910b8af3c787d702bcf77db8a5e2871b428cb642a6d835f331b10b",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/assets/FUNNY_NOVA.png",
+      "bytes": 1128791,
+      "sha256": "5cafb54fabe004d94433f30f043e3349a54690ed772a4e969940043fe051e963",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/assets/NOVA-BLUE.png",
+      "bytes": 915604,
+      "sha256": "5b4fcc53f3782cc4904c039f27fa872814f0b2c73fedd21e776a09208498a004",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/assets/NOVA-MINT.png",
+      "bytes": 924238,
+      "sha256": "b9e6a1eb2e86a92a5492b4a8a8ab7ae962dba407084b9ff97c30dc4d03534c36",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/assets/NOVA-PINK.png",
+      "bytes": 1028986,
+      "sha256": "ca58a211e4f20e63c54a32a4124bd0aeacb7c126dc22c1d690c16f90a6bd506e",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/assets/NOVA-YELLOW.png",
+      "bytes": 1043037,
+      "sha256": "9e3f9a778a816a38ceaefd34a7971b32e357f983697e34a5f717381730a02a69",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/assets/TEA_TIME_ACTION_BGM.mp3",
+      "bytes": 480697,
+      "sha256": "3c5f0831ced86fda7f7d06673757221adf9db77f0831b6d34b195db94ccfcf5c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/FUNNY_NOVA_TEA_TIME_EN.srt",
+      "bytes": 405,
+      "sha256": "e30ca1f703346649f34d0c740ba1eeba5377a8489dc2837893f2ce95401da626",
+      "type": "support"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/FUNNY_NOVA_TEA_TIME_V1_30s_1080p.mp4",
+      "bytes": 32581938,
+      "sha256": "269e0afe82172b7a4a012050e323da5f49ec857329c178b9a056bc6109fef848",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/research/turtle_reference.jpg",
+      "bytes": 257614,
+      "sha256": "b4b7d03f6a14f79a1b10f307e60a9bcd7b1229795986107b8e24c6f03c785826",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/tea_time_led_synced.mp4",
+      "bytes": 34480504,
+      "sha256": "cbbbc0a46d21b8756d089693e5e5f7dab8fd3d75b106e55b250d93a06c602b80",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/tea_time_raw.mp4",
+      "bytes": 43628550,
+      "sha256": "470e7e2a38cf1ce737690c06d4a0928bfe6f6a199b9052f2dc2b9d9296ae7d65",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/blue_milk.wav",
+      "bytes": 61004,
+      "sha256": "fe4c917255f57dc4b86847aa6e1142582c7d746f0d9a5ec9b5230fea701d8a2e",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/blue_safe.wav",
+      "bytes": 123404,
+      "sha256": "aa258ee74051a6f2e65b6eed947e6e582688359c22b4b04f654e272d6789196a",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/blue_strong.wav",
+      "bytes": 72044,
+      "sha256": "bac48b8691fcef756a7bb193ec661b002150667df261b2411b7f927b16da39c2",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/blue_verify.wav",
+      "bytes": 40718,
+      "sha256": "97b91406adfe2fd637115213c979d1ff0b0c5223d92a341e57e3c8ea8a87cb04",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/dialogue_timing_reference.wav",
+      "bytes": 1440078,
+      "sha256": "e127c9fb1a15b8af2b25ce888d720b25cb5769f214a47d49faae4ee390bc1885",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/final_review.jpg",
+      "bytes": 183014,
+      "sha256": "8b64ff24d4e99ba8c2c20726407ec937d70515eb59c56725890af0fb80191db1",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/led_detail.jpg",
+      "bytes": 85643,
+      "sha256": "6d4f8e1421b7b5f9a2072f4cd60a6251b0b513a8fa2cbbef295df4f61843dd57",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/led_review.jpg",
+      "bytes": 200579,
+      "sha256": "282ec721e3de21dd170dd9c3a076fbf2e8026eb28b2c09ae5b2a4f2f11647a17",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/mint_off.wav",
+      "bytes": 38444,
+      "sha256": "75d7bf4c981847660ee96970e4779032bbd430f879d7fafef1ff62a5bae8b3bf",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/mint_verify.wav",
+      "bytes": 25678,
+      "sha256": "dc8d6f5d74153630ef188c541042163100533f18845e559982ed79e4f6b7d661",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/narrator.wav",
+      "bytes": 197804,
+      "sha256": "8996aeb0f429dffb21fad2ab851609095427898dd306d06dd4c7945cb2672345",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/pink_growing.wav",
+      "bytes": 76844,
+      "sha256": "abc2fe3b0805a9c402f64fa17d8d92e5d112c326345f67693d6b18a5b5bdbb1b",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/pink_verify.wav",
+      "bytes": 51278,
+      "sha256": "99e63aacf829aca4eb1c198f435c5be792b1efeb00deec2edbc237b90b8943ed",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/raw_review.jpg",
+      "bytes": 479316,
+      "sha256": "bf3c9190c4b4b1245bd57ce1423a0d6deff8698c2c74834ae42c4439914d80f2",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/raw_review_detail.jpg",
+      "bytes": 238817,
+      "sha256": "da60e2f990d4dd3a68a0d3ad10266e4844d5b519dd5e4cf85a7253671be6fef5",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/ref_blue.wav",
+      "bytes": 103758,
+      "sha256": "a502d24e1ff739c194886978dceb861eb8b326a46261e6788c60a4bac90beabf",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/ref_mint.wav",
+      "bytes": 96078,
+      "sha256": "b2773fa1d072c0f9eb3b481470d228c44c98261cd12a349ffdf96440eb73acb9",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/ref_pink.wav",
+      "bytes": 92238,
+      "sha256": "9df1dada03b1a3d6304442538d293d7e9942dbe8afd20038c6b6a44645161632",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_TEA_TIME_2026-11-08/work/subtitles.ass",
+      "bytes": 1092,
+      "sha256": "055ee3c5dbe8d67bb6f8dff90447910de39b92637f3db4eccbcd8f63c9f38673",
+      "type": "support"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/assets/COSMIC_DOT_white.png",
+      "bytes": 34401,
+      "sha256": "2b27127b30910b8af3c787d702bcf77db8a5e2871b428cb642a6d835f331b10b",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/assets/FUNNY_NOVA.png",
+      "bytes": 1128791,
+      "sha256": "5cafb54fabe004d94433f30f043e3349a54690ed772a4e969940043fe051e963",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/assets/NOVA-BLUE.png",
+      "bytes": 915604,
+      "sha256": "5b4fcc53f3782cc4904c039f27fa872814f0b2c73fedd21e776a09208498a004",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/assets/NOVA-MINT.png",
+      "bytes": 924238,
+      "sha256": "b9e6a1eb2e86a92a5492b4a8a8ab7ae962dba407084b9ff97c30dc4d03534c36",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/assets/NOVA-PINK.png",
+      "bytes": 1028986,
+      "sha256": "ca58a211e4f20e63c54a32a4124bd0aeacb7c126dc22c1d690c16f90a6bd506e",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/assets/NOVA-YELLOW.png",
+      "bytes": 1043037,
+      "sha256": "9e3f9a778a816a38ceaefd34a7971b32e357f983697e34a5f717381730a02a69",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/assets/WRONG_ERA_ACTION_BGM.mp3",
+      "bytes": 480697,
+      "sha256": "2b9220b3781f76161245cac1a3875e5a1432113a931c5176cae1170e47c6f309",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/assets/WRONG_ERA_KICKSTARTER_CENTERED_4K.png",
+      "bytes": 117432,
+      "sha256": "e89b61afc03b67727ab4b03659fdb8febed395616469fd9793d47a93541537d7",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/assets/WRONG_ERA_KICKSTARTER_CTA_4K.png",
+      "bytes": 152458,
+      "sha256": "d837b97a9696b20fa369f50dcae3689b38a7066cfa102df033eb084037273ad1",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/assets/WRONG_ERA_KICKSTARTER_MINIMAL_4K.png",
+      "bytes": 117881,
+      "sha256": "41b87c1babe6a38af83f407581af2075d89be5a15702cf112a4e1b96e2c1387e",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/FUNNY_NOVA_WRONG_ERA_EN.srt",
+      "bytes": 484,
+      "sha256": "37eb6f434e1614dc8bb9dccfe8f5161a7aada6d10a931ab53e800714ffd49962",
+      "type": "support"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/FUNNY_NOVA_WRONG_ERA_V1_30s_720p.mp4",
+      "bytes": 19946958,
+      "sha256": "2073589fa038022f6eb5846b8a4b393305ba09740b89c8d61a2c101f65c7477a",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/FUNNY_NOVA_WRONG_ERA_V2_EN.srt",
+      "bytes": 470,
+      "sha256": "6ab811f68a9694694f447aaa0b447772bbabe12b273c85e3b02eed07f1b34b37",
+      "type": "support"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/FUNNY_NOVA_WRONG_ERA_V2_THIS_WAY_30s_4K.mp4",
+      "bytes": 73661325,
+      "sha256": "bb662174abfe73b6823bcffbd47cd5943b290bf590f67f45df5e914a8c3fff1a",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/FUNNY_NOVA_WRONG_ERA_V2_THIS_WAY_30s_720p.mp4",
+      "bytes": 19994742,
+      "sha256": "ca570530bde7c50f6c08070062c7643de4cf2fb2575f6bdb74cbef31fb376d16",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/FUNNY_NOVA_WRONG_ERA_V3_KICKSTARTER_CTA_32s_4K.mp4",
+      "bytes": 93459027,
+      "sha256": "25c02a96a059f0fc0d285e27e9edb4ee50b5c4687d152e05999e0de2e7b09465",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/FUNNY_NOVA_WRONG_ERA_V4_KICKSTARTER_MINIMAL_32s_4K.mp4",
+      "bytes": 93431921,
+      "sha256": "ecb7a87a4b1a25c019a180931228e5914d383c9d46cfe190b65cc5f250d9f94d",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/FUNNY_NOVA_WRONG_ERA_V5_KICKSTARTER_CENTERED_32s_4K.mp4",
+      "bytes": 93372988,
+      "sha256": "2073c928aaac9278e7e19d2251d07297271bf8cf1a54b01b1b52d2a26be9716d",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/blue_earth.wav",
+      "bytes": 85004,
+      "sha256": "f4bd2edb4ee605c43f1194465c1736c9449ea6421a91e76e3d1971a7e986356b",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/blue_guide.wav",
+      "bytes": 109004,
+      "sha256": "211c53f9413f0001be55b72bb6d1010d80597658716b617d17b4243f852258b8",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/blue_oops.wav",
+      "bytes": 74444,
+      "sha256": "320aaa5ce374ef971d396a455e9f03523120df15a2f21721e1f6f076f8b19f54",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/blue_relief.wav",
+      "bytes": 107084,
+      "sha256": "9cee320d64d44b2f58dfbf07b34c0c6579fd1540c7d525a269def21735a7ef96",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/blue_verify.wav",
+      "bytes": 71438,
+      "sha256": "1ed36ae036bb16c2e35929f1b6a27572aa5f3f2d84e5d51ff8b788795e56d420",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/cta_body_unchanged.mp4",
+      "bytes": 90402556,
+      "sha256": "8bc6d7a2813faa43833274666090effd15bb30c4c4f83ec7f779af89af584b00",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/cta_centered_tail.mp4",
+      "bytes": 1995816,
+      "sha256": "81f49fedb8d04945dbdf29fc59c57f5fc3d6f76c7f8123faaf248d9a8d7524be",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/cta_endcard_centered_preview.jpg",
+      "bytes": 25640,
+      "sha256": "6f4bc12ce19d8758b8fdf07e3c81b876d2ae4433f1621795fc742ecbbc9f8780",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/cta_endcard_minimal_preview.jpg",
+      "bytes": 25539,
+      "sha256": "7089704d02c1b7a6ea2fd2c9c6b917b36c7612ac87cda77ea8ab43fbdf6a4c6a",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/cta_endcard_preview.jpg",
+      "bytes": 34771,
+      "sha256": "b52dda766231224d31b8ec181436b1df151b6239ead985aafe277fa80051711f",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/cta_final_frame.jpg",
+      "bytes": 25628,
+      "sha256": "9b26ce8efa8cae7eef965055aa5f1186b926f1c63ac885bd17a8bfa91d5e1690",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/cta_final_reaction.jpg",
+      "bytes": 71710,
+      "sha256": "4db6deffca4d1a315cb0c6bbe6fefb9093d9199fd5af011072f8f84a99fadeaf",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/dialogue_timing_reference.wav",
+      "bytes": 1440044,
+      "sha256": "0c30855bc4564d9953db67545c08b320745eb489b01568ad86dbbb9102dd697b",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/dialogue_timing_reference_v2.wav",
+      "bytes": 1440044,
+      "sha256": "2cf10a4970f3c3659bcfb525dc9827da0a70d725047cccea7b60bcb9f0e90627",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/ending_review.jpg",
+      "bytes": 125998,
+      "sha256": "0e093e1fe5dc018e9a545bd8c7e954f8e4eeefdfc130bb500760a6c027083090",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/final_review.jpg",
+      "bytes": 193225,
+      "sha256": "ca28dd2c1c0feb231530a7a6e829398452a52d975276bef6adf180ac24a1993a",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/mint_skeleton.wav",
+      "bytes": 87884,
+      "sha256": "7a0a7e8e8eb9d4bed2b27025e76255aa033b836f91ed1669e768a0c410a9e106",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/mint_verify.wav",
+      "bytes": 58638,
+      "sha256": "9ebff1ef0f6d87eff923b933d6f6ea1d5751c920d4216e86e89e492a5be21eb8",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/pink_verify.wav",
+      "bytes": 69418,
+      "sha256": "17147992de76600b565553ca02622b1a6668905ad6e63d1823de3bcf4e809f1e",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/pink_year.wav",
+      "bytes": 104086,
+      "sha256": "7a0d883a2f5c84f57db785465f63c7788d83adf09bc97892c393543ced5622c4",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/pink_year_original.wav",
+      "bytes": 76364,
+      "sha256": "1b3680e2a6bbc1df807feb1924508d638edbf017b467451e1401a22e4a6d485c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/raw_review.jpg",
+      "bytes": 196719,
+      "sha256": "1775afcc431b065bf88d4cf90e2a4d66401894e1f3241d9a81fe8b6281ec8a2e",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/ref_blue.wav",
+      "bytes": 103758,
+      "sha256": "a502d24e1ff739c194886978dceb861eb8b326a46261e6788c60a4bac90beabf",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/ref_mint.wav",
+      "bytes": 96078,
+      "sha256": "b2773fa1d072c0f9eb3b481470d228c44c98261cd12a349ffdf96440eb73acb9",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/ref_pink.wav",
+      "bytes": 92238,
+      "sha256": "9df1dada03b1a3d6304442538d293d7e9942dbe8afd20038c6b6a44645161632",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/ref_yellow.wav",
+      "bytes": 103758,
+      "sha256": "1e435d985d57dfe2e9f72883573e362fc107a5dcdb63340f81eda21fa48da83c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/series_reference_review.jpg",
+      "bytes": 76578,
+      "sha256": "e42aae621d07c2fe0d1445aecf55c1a132e929b950e8a1c54fdf5bfde8591d89",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/subtitles.ass",
+      "bytes": 1187,
+      "sha256": "41f9b1ffc3e59d6b18a14459dec81ee45d981b9c89023a6fbc6019197d20662c",
+      "type": "support"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/subtitles_v2.ass",
+      "bytes": 1173,
+      "sha256": "a858ba780861267009632037c153fde83cac03b959b6f214618961ac0582bc99",
+      "type": "support"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/upscale_4k_review.jpg",
+      "bytes": 232844,
+      "sha256": "18ff4a1aae9477a41e6ecb4d49376724b5dc9c2909c8b1aeed1028d82e58887c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/v2_yellow_review.jpg",
+      "bytes": 48914,
+      "sha256": "065c446eed5af7069f254306cf072a33cca4e0d4dc1ff83a745822bd7dd33851",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/yellow_door.wav",
+      "bytes": 78764,
+      "sha256": "6f09b94b95dad68aa4fff68c1bdaa070d8437ec0a087d517ebc6adc55b989cde",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/yellow_this_way.wav",
+      "bytes": 30764,
+      "sha256": "5341e39247ad386399552074302fac5b8ebdb6b207ab65bcbc939808825f41b5",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/work/yellow_verify.wav",
+      "bytes": 52558,
+      "sha256": "d7cb8cfec8ce61790de4a50a9a3b5ef6b01b6a449eb4901f121c876cf9fbc136",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/wrong_era_raw.mp4",
+      "bytes": 36899481,
+      "sha256": "7d18324e474f4b9bf7edb5ec29a1a946555da6064442139917502790ca5b6eb6",
+      "type": "media"
+    },
+    {
+      "path": "outputs/FUNNY_NOVA_WRONG_ERA_2026-11-27/wrong_era_v2_upscale_provider.mp4",
+      "bytes": 73662365,
+      "sha256": "7dac09a6418abfce5c150e7836b0312464ce12874e2ff9e847cad7039df8347c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/logo/FUNNY_NOVA.png",
+      "bytes": 1379786,
+      "sha256": "583651f44752a6f38ba40388841a6dc2ddf25b5f84320bdd8dd72ebad68e7355",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/logo/FUNNY_NOVA_EDITORIAL_BLACK.png",
+      "bytes": 1128791,
+      "sha256": "5cafb54fabe004d94433f30f043e3349a54690ed772a4e969940043fe051e963",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/music/FUNNY_NOVA_ACTION_BGM_30s.mp3",
+      "bytes": 480697,
+      "sha256": "63ae8c2b9eaa1041d4699857d58438f203a037144cc217758e27c0df91744cbd",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/music/FUNNY_NOVA_BGM_30s.mp3",
+      "bytes": 480697,
+      "sha256": "45bc612cd5f410f9e3ba955e4ec52ef81a059f6ec546a10253465da998afac8a",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/NOVA_HOLD_THE_GATE.mp4",
+      "bytes": 28002672,
+      "sha256": "72a9882e78f6da5494f33eabc42eb403d70dd8f7b2cc7d87439f0993361405e0",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v10/FUNNY_NOVA_HOLD_THE_GATE_V10_ACTION_LIPSYNC.mp4",
+      "bytes": 33686303,
+      "sha256": "a2706da68e9d437813ee9d2efe6832b6caf310ef6947d3a2a61dabcb9593e474",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v10/mint_led_synced.mp4",
+      "bytes": 12982433,
+      "sha256": "4fe2df17b0cdd6f2b80ff8d5fcd3fc849628ef52faed9c4bb4cd52c4cd69ae61",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v10/mint_lipsync_edit.mp4",
+      "bytes": 12760601,
+      "sha256": "3f342b85f4c2a61922ffec6bb4b903858399859795f372be2b5c1b1d6c287981",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v10/work/action_review.jpg",
+      "bytes": 464333,
+      "sha256": "085a9ae933cabeaa786b44c996d03deae2c6accc9271e475000fe572d522a1cc",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v10/work/face.jpg",
+      "bytes": 72488,
+      "sha256": "3a618f5ea4d751ae231dc91249cbc5ba93c6501b3722821e650cea4c1922c3b1",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v10/work/final_sync_review.jpg",
+      "bytes": 276590,
+      "sha256": "680c662ebe2048ecd7742f97f926ccefc99125cbfebed40f40bb52596cea6e25",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v10/work/mint_timed_reference.wav",
+      "bytes": 384078,
+      "sha256": "675168ee67510f0cf43944545f578e2a31feaaafd8d71ef5b6e0866dd79fc34a",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v10/work/mouth_review.jpg",
+      "bytes": 412549,
+      "sha256": "1543fa594f3060add1c4698b185434fd6896db2758562a82a5016dca0fee6e00",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v10/work/synced_face_review.jpg",
+      "bytes": 162036,
+      "sha256": "8b4538de5c568648be10a01ca2d050566bdd4b4924cb88c5c8415178629c35f6",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v11/FUNNY_NOVA_HOLD_THE_GATE_V11_KO_SUB_AD_NARRATION.mp4",
+      "bytes": 33104326,
+      "sha256": "d1000b35ed291eaac7c1d693eaa9f13eb63da24ed1db84ee1c460c4e320062fc",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v11/FUNNY_NOVA_KO.srt",
+      "bytes": 466,
+      "sha256": "ee6fc216474b8abbe97b48c35638457f4e266c577b0c94054416b811bd98e690",
+      "type": "support"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v11/work/movie_subtitles.ass",
+      "bytes": 1228,
+      "sha256": "8c17eb3021c2ca121f8d27bd25e74a20e6a5d43902ebfbfd1104ec73e9ac4551",
+      "type": "support"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v11/work/narration_raw.wav",
+      "bytes": 255404,
+      "sha256": "7668ee03d8eaa84160d318a1b4b8c034ff828446e220b3388fce58c1fbd47552",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v11/work/subtitle_review.jpg",
+      "bytes": 281981,
+      "sha256": "23462c696b40fd4fcb6920bcdb5c37cec852ac2d2baa2cac400d1c7360ce6af4",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v12/FUNNY_NOVA_EN_ITALIC.srt",
+      "bytes": 446,
+      "sha256": "03c58d84bd717e82ec4dbc44d26acbcbf9d4bd3f91eeeae93b13c642bc8184d9",
+      "type": "support"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v12/FUNNY_NOVA_HOLD_THE_GATE_V12_EN_ITALIC.mp4",
+      "bytes": 33120133,
+      "sha256": "0546e43bd301b7e27ce437b29e2eb64756a6f26332a38d66b9055ea234f3c3a2",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v12/work/movie_en_italic.ass",
+      "bytes": 1152,
+      "sha256": "1e14c4cec88f60e27c2f9ae80c7aae3dfcbc5801df2309a5a9411b9ae2f45ab2",
+      "type": "support"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v12/work/render.py",
+      "bytes": 2663,
+      "sha256": "2f7a46a22ef98abfb6282a07209a109cf63f7a100032118cab7604c068fee638",
+      "type": "support"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v12/work/subtitle_review.jpg",
+      "bytes": 286088,
+      "sha256": "051293295e32feaaae768c3e423a045f7366294eb9e2a5a747328a39ab4026f0",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v13/FUNNY_NOVA_ALL_EN_ITALIC.srt",
+      "bytes": 446,
+      "sha256": "9c05c9a8c48dfb79442d4fc5d18663a30657c9052c0141c4ef94d82c255dc7b6",
+      "type": "support"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v13/FUNNY_NOVA_HOLD_THE_GATE_V13_ALL_ENGLISH.mp4",
+      "bytes": 33193127,
+      "sha256": "235bb0795295eca7a258112a10eb7956634ac72b875a82ea54c4288cbb7cea98",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v13/work/ending_review.jpg",
+      "bytes": 148790,
+      "sha256": "1f2f9a9f15a16cd10b327e80afaccb197e5c674d38e6e59524c36595501ddd96",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v13/work/movie_subtitles.ass",
+      "bytes": 1152,
+      "sha256": "48c267a8e53397ec04b3d8bdabd316432103f4a6ce36d0928873d38a213c1c41",
+      "type": "support"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v13/work/narration_en.wav",
+      "bytes": 299564,
+      "sha256": "f181feb2ab60a0f1cf85b6cc79074498282197506ace282b3196ef3ce2092504",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v13/work/render.py",
+      "bytes": 4351,
+      "sha256": "78b81f7aa32e1925458a09f70a28447fb91f7d1b0c7d143e7fed4216aa60df33",
+      "type": "support"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v14/FUNNY_NOVA_HOLD_THE_GATE_V14_COSMIC_DOT_END.mp4",
+      "bytes": 32436893,
+      "sha256": "9a2adbd85e193457e208d067dd302b196784108d8c65b485a587918c19baa911",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v14/work/endcard_review.jpg",
+      "bytes": 160824,
+      "sha256": "73adfebb92d756860ca5ca1287b55b05e2f6ca7e40876d39b1b0191b9ea2a1d5",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v14/work/render.py",
+      "bytes": 2603,
+      "sha256": "350288b87f0921f088956716dc7878bedc4923b0a1697cd14dfdb1f3eeb9009c",
+      "type": "support"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v15/FUNNY_NOVA_HOLD_THE_GATE_V15_SMALL_COSMIC_DOT_END.mp4",
+      "bytes": 32433400,
+      "sha256": "d415a0b1e4f5e2e98c15f504895123e9e12f3a4031bf983b2d8d3619465b27da",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v15/work/final_endcard.jpg",
+      "bytes": 16843,
+      "sha256": "99d24970b2a0e874fbb918152b97f1af8c5148eb4d4e1fd224592db6cad79214",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v15/work/render.py",
+      "bytes": 2611,
+      "sha256": "68bfeccbe377cb0efa49b1fe664bd96555248063cf4f264e1931b7e5435bbf7a",
+      "type": "support"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/action_plate.mp4",
+      "bytes": 43607937,
+      "sha256": "6d6fa4cba456c2cab2506fda1a5d0cd4324c0632450483662e84f28824606256",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/NOVA_HOLD_THE_GATE_V2.mp4",
+      "bytes": 33883693,
+      "sha256": "b81b93ee6a4b375dffee30d38d9dad64b138961dbb1cd14697bb49332a8db1a2",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/action.jpg",
+      "bytes": 242251,
+      "sha256": "98598f772dc61548dff731378bcbc945132909be156b4d7ed4584c01c798a3d3",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/converted/mint/vc_mint_tts_mint_voice_reference_1.0_30_0.7.wav",
+      "bytes": 180304,
+      "sha256": "c7e98cda409c4aca9144ee166313f2dfde5dc8da2bcd081333573d83842fd96f",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/converted/pink/vc_pink_tts_pink_voice_reference_1.0_30_0.7.wav",
+      "bytes": 183376,
+      "sha256": "3f59dae47b4bcef251949007e185d2f5c75e75b47c4ef9eecd6abc1a03148d79",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/converted/yellow/vc_yellow_tts_yellow_voice_reference_1.0_30_0.7.wav",
+      "bytes": 248912,
+      "sha256": "36194a711d47ea3550462669608ab15037cac41d09181efc0af9a63f9727c3f0",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/converted_take2/mint/vc_mint_v1_cue_mint_voice_reference_1.0_42_0.7.wav",
+      "bytes": 136272,
+      "sha256": "a18b2d6a0ae2fd8ab768e644d08ff8e1eb5e9ec79c0f2649f7250748aa502bc9",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/converted_take2/pink/vc_pink_v1_cue_pink_voice_reference_1.0_42_0.7.wav",
+      "bytes": 162896,
+      "sha256": "983081ea632debcb35d0b60156ba0304ec40e3e16e5a22f6e07f0566add36303",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/converted_yellow_v3/yellow/vc_yellow_v1_cue_yellow_voice_reference_1.0_42_0.7.wav",
+      "bytes": 260176,
+      "sha256": "de2a9303aa56e454125b3fb21b29d11e58ab1028452bd02db67366d3ebe08b89",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/mint_tts.wav",
+      "bytes": 90418,
+      "sha256": "aa9fb712e2a89099c31c936fdf9c61cd32b519ce27565a0c431c038e884aa90e",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/mint_v1_cue.wav",
+      "bytes": 99278,
+      "sha256": "615f22827b2516125ec20b187073ec99cf00514d1749c3fd1e04cb3448b6457b",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/mint_verify.wav",
+      "bytes": 49492,
+      "sha256": "4b9efcfba1f7bf9d805f353cdbdb546647dee5b985b1b1eb6c436ce65e0e06fe",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/mint_voice_reference.wav",
+      "bytes": 144078,
+      "sha256": "c6262c1c962bec7e859f911bf459452fcd78654977aebde1b86bba2a95a8d0d7",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/pink_tts.wav",
+      "bytes": 91738,
+      "sha256": "6d825ca1775824049d5a46e1071620ed04d2e78c8e3249812364b1ab21b12b02",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/pink_v1_cue.wav",
+      "bytes": 118478,
+      "sha256": "145d0dc5541fbb9575a77676e562b91a72fa5ca9c1475a0601e653a251137aa5",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/pink_verify.wav",
+      "bytes": 59150,
+      "sha256": "173df404e74d8ae637513d4c487aa21e63dd526b537ea88ed5bf2a2e661f3297",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/pink_voice_reference.wav",
+      "bytes": 144078,
+      "sha256": "bd46fef80e6dd1f705733ea65542bf7da6761c17a545c8e652cf856bfd71b2fc",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/review.jpg",
+      "bytes": 414464,
+      "sha256": "a62e7182007835f4d41e2478e76ce9ba52e66f3bfa2b65eae9277054f994f397",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/timing.jpg",
+      "bytes": 408165,
+      "sha256": "3535e87c4a6a7e938a8d5065ad9b20abc2e265c6835d135ad444a42d4e53e232",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/yellow_tts.wav",
+      "bytes": 124814,
+      "sha256": "590ac694aba7767af7bbb78d9b08d8d24602df4e93824dc589fe43f2db0e43a4",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/yellow_v1_cue.wav",
+      "bytes": 188878,
+      "sha256": "d20c79aa3613621f53cfa2bea8dee86c077439ac73c3a1ec27a4618ac973943d",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/yellow_verify.wav",
+      "bytes": 94444,
+      "sha256": "0661558798a3ceb43560e8df4d65b61c955d051b6c454556f51482fd8a45fa0a",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v2/work/yellow_voice_reference.wav",
+      "bytes": 144078,
+      "sha256": "6d803c4a537ccf25543dea3287f21ba150550fdc3e2fa8387824c9fc6bacb99b",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v3/FUNNY_NOVA_HOLD_THE_GATE_V3.mp4",
+      "bytes": 33657358,
+      "sha256": "35f339cc3bac1267e583bb43ac5666c5a74d6cf681b15d3f9743b39beb4a21ac",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v3/work/intro.jpg",
+      "bytes": 70348,
+      "sha256": "76b529437e70679924443a33e15742eb5003143debbce5dbbe3c5f609ce78967",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v3/work/review.jpg",
+      "bytes": 421287,
+      "sha256": "c0e837517c2d55c46c22539769959ce607c684dcf8d2322ae71a091f0e25e835",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v4/FUNNY_NOVA_HOLD_THE_GATE_V4.mp4",
+      "bytes": 30876383,
+      "sha256": "e21b16087291408ed56226cbfcd25277d4174ffe0ab43e35fffb02a28a6b789c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v4/work/intro.jpg",
+      "bytes": 47072,
+      "sha256": "4855a607f088903a6125431a7da8cd3ca084de170bb9a3cf35c9d3d53f768ad4",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v4/work/render.py",
+      "bytes": 906,
+      "sha256": "051ad2bf039cede7d96a92c3a67bf8a124282582169f16dfa2a9e57d2376eb68",
+      "type": "support"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v5/FUNNY_NOVA_HOLD_THE_GATE_V5_MINT_PANIC.mp4",
+      "bytes": 28938314,
+      "sha256": "799f43882c89be19d81b8fa2bf9d45194da4d69d8a6fb4140d7f82f72c2dd3bc",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v5/mint_panic_insert.mp4",
+      "bytes": 13776130,
+      "sha256": "d0249363afb4a399d148878c81256562c24498ea2af46de3f05ea55d3223e4b1",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v5/work/converted_panic/mint/vc_mint_panic_cue_mint_voice_reference_1.0_42_0.7.wav",
+      "bytes": 273488,
+      "sha256": "02eca3cc1973a9581a2dc584c5683a2575dfb78b7dcb9f0822235e503be58a02",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v5/work/final_join.jpg",
+      "bytes": 189559,
+      "sha256": "482ee937a06910484f0c65da95d723c1aeca9815e43ed32d5aa0c18b3645b682",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v5/work/gate_reference.jpg",
+      "bytes": 51597,
+      "sha256": "4e68edcf61a9e5b070600544ffa6c7b6ab7a132733b8e8ab224a5345331c3204",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v5/work/insert_review.jpg",
+      "bytes": 474364,
+      "sha256": "335e9bf69d748e09112512c07b566186ec003864a8c1493ed2e70950b62ebdad",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v5/work/join_review.jpg",
+      "bytes": 266146,
+      "sha256": "849c3802aa3e76fda6aaf0a751a35b13d84b246ac80597a4f5f1034cb88712b9",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v5/work/mint_panic_cue.wav",
+      "bytes": 198478,
+      "sha256": "ebec79f0efe3d5919f9ff1f0e67e33f09987945894c42d5c27f4776fe5f02211",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v5/work/mint_verify.wav",
+      "bytes": 99274,
+      "sha256": "b6e9681eec03d82c93ff30cbd38d15581985bee1db8900f050bf61a65158b17a",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v5/work/mint_voice_reference.wav",
+      "bytes": 144078,
+      "sha256": "c6262c1c962bec7e859f911bf459452fcd78654977aebde1b86bba2a95a8d0d7",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v5/work/review.jpg",
+      "bytes": 433481,
+      "sha256": "fa215d3820ada263d7de6a504dd9089bd5e7374c17390c032ac53dabc7113e7c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v6/FUNNY_NOVA_HOLD_THE_GATE_V6_LOGO_FADE.mp4",
+      "bytes": 32357995,
+      "sha256": "9d5ea037b90b2ad8c1c293d769c381742ca87c212625c147dc3574a53cda9553",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v6/work/fade_review.jpg",
+      "bytes": 275063,
+      "sha256": "804fbaf5204059ecb4cea06d493fa3a412926d98ecaadc427193f090ae31f937",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v6/work/FUNNY_NOVA_approved.png",
+      "bytes": 1383603,
+      "sha256": "4779180ce95ff2e91d61b4d1ec04ed932b89c1095c99246371224a7f451ac4c0",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v6/work/render.py",
+      "bytes": 1304,
+      "sha256": "4bc42ee0616817985a6d2ac73e3f8b8151c93924b87df72de6854f7b09b17c12",
+      "type": "support"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v7/FUNNY_NOVA_HOLD_THE_GATE_V7_MINT_VOICE.mp4",
+      "bytes": 32349459,
+      "sha256": "6744f05246f0cc3ef92bac46e321eae6d22933c184341cfe5d2c5a67845f78d1",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v7/MINT_Somebody_Help_Me.mp3",
+      "bytes": 27404,
+      "sha256": "1a383d535e3f572f1938d09cba8090ce43b8f6a2bc4f38483bbd033704fefdba",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v7/work/mint_42.wav",
+      "bytes": 61484,
+      "sha256": "ab3e2dd4bb7189682680dbbf41de827e7812e7ca42bd9f8642192ea33e7effaa",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v7/work/mint_74.wav",
+      "bytes": 572204,
+      "sha256": "22c6796389bebd1ece096c675a16636b76d8b259ee2de1129575253faf8aa894",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v7/work/mint_verify.wav",
+      "bytes": 381518,
+      "sha256": "6ee0199b820c822f8c09ae3c04e489694ca4ac9cd1ee59d2999becb1b49152dd",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v9/FUNNY_NOVA_HOLD_THE_GATE_V9_MINT_URGENT.mp4",
+      "bytes": 32366772,
+      "sha256": "def2670af8b17a274a19aba041d11e57f80a0b25cafba5ce09e3232bb3ee6029",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v9/MINT_Somebody_Help_Me_Urgent.mp3",
+      "bytes": 43244,
+      "sha256": "179431e6c904d373600bd0450727581b2aac492b3ee95c4935787e8a5511853f",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v9/work/mint_canonical_21.wav",
+      "bytes": 76844,
+      "sha256": "6cc7fef81195cfdb2bfb5827bbd7b7707bc674ff815f346672e5fd051c4a644c",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v9/work/mint_identity_and_urgent_reference.wav",
+      "bytes": 188294,
+      "sha256": "5e28271f14f70d4a7f2f61a2f8afcca3780ea1fad3b0326ca8f74b1e08d39141",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v9/work/mint_small_canonical_21.wav",
+      "bytes": 96044,
+      "sha256": "65c05a68ee92f7391dcd26806ae11ffaf90dc9ecc98acce1c732487a2567e8b1",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v9/work/mint_small_canonical_84.wav",
+      "bytes": 65324,
+      "sha256": "a7f41b445d1da857031ba3d8894bece5e43617b0df8c6c72aca1b1e15dbf7b85",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v9/work/mint_small_urgent_42.wav",
+      "bytes": 49964,
+      "sha256": "8555878f7dc4cf7c2e34fba02c7738ba8ed96d0490b59e2494f37d94638f50e9",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v9/work/mint_urgent_21.wav",
+      "bytes": 57644,
+      "sha256": "3e0f93dbc6e9d1810eeeae6c92b4db5716a37c249f4de9e97983c75b3c6ef023",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v9/work/mint_urgent_42.wav",
+      "bytes": 53804,
+      "sha256": "bebc73d7dc0fd6e051d3976a9dc2689e2c040896beb0bcc7c69d5b06bf179bba",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/v9/work/mint_verify.wav",
+      "bytes": 43598,
+      "sha256": "abfd19ef3527397f8fb5cb4cf2096e7c2832b31d0fb238ac307c4131c1f43411",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/work/MINT.png",
+      "bytes": 924238,
+      "sha256": "b9e6a1eb2e86a92a5492b4a8a8ab7ae962dba407084b9ff97c30dc4d03534c36",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/work/MINT.wav",
+      "bytes": 322008,
+      "sha256": "60b377f37bb0136b0025e78ed579e035b0c587de8c4d6f9e783a616415ca1ca6",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/work/PINK.png",
+      "bytes": 1028986,
+      "sha256": "ca58a211e4f20e63c54a32a4124bd0aeacb7c126dc22c1d690c16f90a6bd506e",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/work/PINK.wav",
+      "bytes": 330828,
+      "sha256": "1b626faba6ee45c43bd47372c92fd5216702ade848550f7557fd74990195d102",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/work/review.jpg",
+      "bytes": 506960,
+      "sha256": "4bd1acb32ab72d609af58e84897acaca60c184fd0d9f9d7ed651b902d0be87c5",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/work/YELLOW.png",
+      "bytes": 1043037,
+      "sha256": "9e3f9a778a816a38ceaefd34a7971b32e357f983697e34a5f717381730a02a69",
+      "type": "media"
+    },
+    {
+      "path": "outputs/NOVA_HOLD_THE_GATE_2026-11-06/work/YELLOW.wav",
+      "bytes": 304368,
+      "sha256": "74ad53ffbe7ce72dac8ff5ec81d999919b95394baa41c63ec83681cac5a2e142",
+      "type": "media"
+    },
+    {
+      "path": "SVG/COSMIC_DOT_white.png",
+      "bytes": 34401,
+      "sha256": "2b27127b30910b8af3c787d702bcf77db8a5e2871b428cb642a6d835f331b10b",
+      "type": "media"
+    },
+    {
+      "path": "노바 목소리 최종/nova_blue.mp3",
+      "bytes": 35570,
+      "sha256": "07cb6d083087d71dfc0445b21abbb8c3f0ab28352ef270d68cfed958c25c7796",
+      "type": "media"
+    },
+    {
+      "path": "노바 목소리 최종/nova_mint.mp3",
+      "bytes": 33062,
+      "sha256": "f4df3297cd9d3ac0f4a5362acbe9f90d49426d0c503eaacd68d6842057f97dec",
+      "type": "media"
+    },
+    {
+      "path": "노바 목소리 최종/nova_pink.mp3",
+      "bytes": 31808,
+      "sha256": "7523a6e017806e63c48bfaeb8ee0171a23c61dd8bfac7a944e0ca836e9acc051",
+      "type": "media"
+    },
+    {
+      "path": "노바 목소리 최종/nova_yellow.mp3",
+      "bytes": 35570,
+      "sha256": "dff47eae36f1d97dd7f49e57646e624833c8b5e968abfe4f75c36ce64f6bfe4e",
+      "type": "media"
+    },
+    {
+      "path": "노바 시네마틱/NOVA-BLUE.png",
+      "bytes": 915604,
+      "sha256": "5b4fcc53f3782cc4904c039f27fa872814f0b2c73fedd21e776a09208498a004",
+      "type": "media"
+    },
+    {
+      "path": "노바 시네마틱/NOVA-MINT.png",
+      "bytes": 924238,
+      "sha256": "b9e6a1eb2e86a92a5492b4a8a8ab7ae962dba407084b9ff97c30dc4d03534c36",
+      "type": "media"
+    },
+    {
+      "path": "노바 시네마틱/NOVA-PINK.png",
+      "bytes": 1028986,
+      "sha256": "ca58a211e4f20e63c54a32a4124bd0aeacb7c126dc22c1d690c16f90a6bd506e",
+      "type": "media"
+    },
+    {
+      "path": "노바 시네마틱/NOVA-YELLOW.png",
+      "bytes": 1043037,
+      "sha256": "9e3f9a778a816a38ceaefd34a7971b32e357f983697e34a5f717381730a02a69",
+      "type": "media"
+    }
+  ]
+}

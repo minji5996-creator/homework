@@ -1,0 +1,27 @@
+1
+00:00:03,350 --> 00:00:05,280
+<i>Earth. Right on time.</i>
+
+2
+00:00:06,200 --> 00:00:08,527
+<i>Blue… what year did you pick?</i>
+
+3
+00:00:09,250 --> 00:00:10,960
+<i>Oh. Oops.</i>
+
+4
+00:00:17,000 --> 00:00:19,430
+<i>Mint. Breathe. Follow my voice.</i>
+
+5
+00:00:20,000 --> 00:00:20,800
+<i>This way!!</i>
+
+6
+00:00:22,200 --> 00:00:24,590
+<i>See? Nothing to worry about.</i>
+
+7
+00:00:25,200 --> 00:00:27,190
+<i>THEN WHY IS IT STILL HERE?!</i>
